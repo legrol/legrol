@@ -529,7 +529,7 @@
   <tr>
     <th bgcolor="#2A403D" align="center">01.Cybersecurity_Pool</th>
     <th bgcolor="#2A403D" align="center">02.Darkly</th>
-    <th bgcolor="#2A403D" align="center">03.ft_malcom</th>
+    <th bgcolor="#2A403D" align="center">03.ft_malcolm</th>
     <th bgcolor="#2A403D" align="center">04.woody-woodpacker</th>
     <th bgcolor="#2A403D" align="center">05.snow-crash</th>
   </tr>
@@ -552,9 +552,9 @@
       </a>
     </td>
     <td align="center" valign="middle">
-      <a href="https://github.com/legrol/03.ft_malcom">
+      <a href="https://github.com/legrol/03.ft_malcolm">
         <img
-          src="https://img.shields.io/badge/ft_malcom-%23CFAEFC?style=flat-square&logo=github"
+          src="https://img.shields.io/badge/ft_malcolm-%23CFAEFC?style=flat-square&logo=github"
           alt="yyy #CFAEFC"
         />
       </a>
